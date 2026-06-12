@@ -1,0 +1,25 @@
+# Config (contains API keys and passwords)
+config.json
+
+# Redbubble session
+rb_cookies.pkl
+chrome_profile/
+chrome_profile_test/
+
+# Generated output
+output/
+*.png
+*.jpg
+*.jpeg
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
